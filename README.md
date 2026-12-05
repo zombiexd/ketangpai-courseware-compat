@@ -1,5 +1,5 @@
 原作者 [ypicx](https://github.com/ypicx) · [原项目 ketangpai_downloader](https://github.com/ypicx/ketangpai_downloader)
-
+将无法下载的课件抓取下载到本地
 # 课堂派课件预览适配 v4.1.0
 
 v4.1.0 新增对课堂派新版 `www.ketangpai.com/#/coursewareStudy` 课件预览的支持。脚本通过页面自带的翻页控件逐页读取已经显示的预览图片，显示处理进度，再按页序合成图片版 PDF。浏览器会回到开始处理时的页码。逐页浏览可能更新课堂派的学习进度。
